@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aquino María Abogada | Estudio Jurídico en Formosa</title>
+
+<meta name="description" content="Abogada en Formosa especializada en derecho de familia, juicios ejecutivos, derecho penal, violencia de género y asesoramiento jurídico integral.">
+<meta name="keywords" content="abogada de Formosa, abogada de familia, juicios ejecutivos, derecho penal, violencia de género">
+<meta name="author" content="Aquino María Abogada">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat', sans-serif;
+background:#e9e9e9;
+color:#2f2f2f;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:40px 20px;
+}
+
+header{
+background:linear-gradient(135deg,#2f4f3f,#466b57);
+color:white;
+padding:90px 20px;
+border-radius:28px;
+text-align:center;
+box-shadow:0 15px 35px rgba(0,0,0,0.18);
+position:relative;
+overflow:hidden;
+}
+
+header::before{
+content:'';
+position:absolute;
+width:320px;
+height:320px;
+background:rgba(255,255,255,0.08);
+border-radius:50%;
+top:-100px;
+right:-100px;
+}
+
+header h1{
+font-family:'Playfair Display', serif;
+font-size:3.5rem;
+margin-bottom:10px;
+position:relative;
+z-index:2;
+}
+
+header p{
+font-size:1.1rem;
+opacity:0.95;
+position:relative;
+z-index:2;
+}
+
+.cta{
+margin-top:25px;
+font-size:1rem;
+font-weight:500;
+position:relative;
+z-index:2;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:18px;
+margin-top:35px;
+flex-wrap:wrap;
+position:relative;
+z-index:2;
+}
+
+.buttons a{
+text-decoration:none;
+background:white;
+color:#2f4f3f;
+padding:14px 28px;
+border-radius:50px;
+font-weight:600;
+transition:0.3s ease;
+box-shadow:0 5px 15px rgba(0,0,0,0.12);
+}
+
+.buttons a:hover{
+background:#dfe9e3;
+transform:translateY(-3px);
+}
+
+.section-title{
+text-align:center;
+margin:70px 0 35px;
+font-size:2rem;
+color:#2f4f3f;
+font-family:'Playfair Display', serif;
+}
+
+.banner{
+margin-top:50px;
+background:white;
+padding:35px;
+border-radius:24px;
+border-left:6px solid #466b57;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+.banner h2{
+color:#2f4f3f;
+margin-bottom:15px;
+font-family:'Playfair Display', serif;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:30px 20px;
+border-radius:22px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+border-top:5px solid #466b57;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card h3{
+color:#2f4f3f;
+margin-bottom:12px;
+}
+
+.about,
+.contact,
+.payment{
+margin-top:70px;
+background:white;
+padding:45px;
+border-radius:24px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.about h2,
+.contact h2,
+.payment h2{
+text-align:center;
+margin-bottom:25px;
+color:#2f4f3f;
+font-family:'Playfair Display', serif;
+font-size:2rem;
+}
+
+.about p{
+margin-bottom:18px;
+text-align:justify;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+input,
+textarea{
+padding:16px;
+border-radius:12px;
+border:1px solid #ccc;
+font-family:'Montserrat', sans-serif;
+}
+
+textarea{
+min-height:120px;
+resize:none;
+}
+
+.submit-btn{
+background:#2f4f3f;
+color:white;
+border:none;
+padding:16px;
+border-radius:50px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.submit-btn:hover{
+background:#466b57;
+}
+
+.payment-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+margin-bottom:35px;
+}
+
+.payment-box{
+background:#f5f5f5;
+padding:25px;
+border-radius:20px;
+text-align:center;
+}
+
+.bank-box{
+background:#f4f4f4;
+padding:35px;
+border-radius:22px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.bank-box h3{
+color:#2f4f3f;
+margin-bottom:15px;
+}
+
+.info-box{
+margin-top:30px;
+text-align:center;
+}
+
+.floating-whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#2f4f3f;
+color:white;
+padding:16px 22px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+z-index:999;
+transition:0.3s ease;
+}
+
+.floating-whatsapp:hover{
+background:#466b57;
+transform:scale(1.05);
+}
+
+footer{
+margin-top:60px;
+text-align:center;
+padding:25px;
+color:#555;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2.4rem;
+}
+
+.about,
+.contact,
+.payment,
+.banner{
+padding:30px 20px;
+}
+
+.floating-whatsapp{
+left:15px;
+right:15px;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>Aquino María Abogada</h1>
+
+<p>Asesoramiento jurídico integral con compromiso, ética y profesionalismo.</p>
+
+<div class="cta">
+Consultá por tu situación jurídica · Asesoramiento personalizado · Defensa estratégica de tus derechos.
+</div>
+
+<div class="buttons">
+<a href="https://wa.me/543704837999" target="_blank">WhatsApp</a>
+<a href="https://www.instagram.com/" target="_blank">Instagram Profesional</a>
+<a href="#consulta">Reservar Consulta</a>
+</div>
+
+</header>
+
+<section class="banner">
+
+<h2>Atención presencial y consultas virtuales</h2>
+
+<p><strong>Dirección:</strong> España 66, piso 8, oficina 88 · Formosa, Argentina.</p>
+
+<p>También realizamos consultas virtuales para brindarte asesoramiento profesional desde cualquier lugar.</p>
+
+</section>
+
+<h2 class="section-title">Áreas de Práctica</h2>
+
+<section class="grid">
+
+<div class="card">
+<h3>Derecho Civil</h3>
+<p>Asesoramiento y representación en conflictos civiles y patrimoniales.</p>
+</div>
+
+<div class="card">
+<h3>Juicios Ejecutivos</h3>
+<p>Gestión de cobros judiciales, ejecución de pagarés y recupero de créditos.</p>
+</div>
+
+<div class="card">
+<h3>Derecho de Familia</h3>
+<p>Divorcios, alimentos, cuidado personal, régimen de comunicación y filiación.</p>
+</div>
+
+<div class="card">
+<h3>Derecho Penal</h3>
+<p>Defensa y acompañamiento jurídico en procesos penales.</p>
+</div>
+
+<div class="card">
+<h3>Derecho Previsional</h3>
+<p>Jubilaciones, pensiones y trámites previsionales integrales.</p>
+</div>
+
+</section>
+
+<h2 class="section-title">¿Por qué elegir mi estudio?</h2>
+
+<section class="grid">
+
+<div class="card">
+<h3>Atención personalizada</h3>
+<p>Cada caso recibe un análisis individual y estratégico adaptado a las necesidades del cliente.</p>
+</div>
+
+<div class="card">
+<h3>Compromiso y confidencialidad</h3>
+<p>Trabajamos con absoluta reserva profesional, responsabilidad y compromiso.</p>
+</div>
+
+<div class="card">
+<h3>Información clara</h3>
+<p>Mantenemos una comunicación transparente durante todo el proceso judicial.</p>
+</div>
+
+<div class="card">
+<h3>Seguimiento constante</h3>
+<p>Realizamos un acompañamiento permanente en cada caso.</p>
+</div>
+
+<div class="card">
+<h3>Asesoramiento estratégico</h3>
+<p>Buscamos soluciones jurídicas eficientes orientadas a proteger tus derechos.</p>
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>La labor del abogado</h2>
+
+<p>
+La función del abogado dentro de un proceso judicial es representar, asesorar y proteger los derechos e intereses de cada persona que requiere asistencia legal.
+</p>
+
+<p>
+El ejercicio profesional exige compromiso, responsabilidad y actualización constante para brindar soluciones jurídicas claras y estratégicas.
+</p>
+
+<p>
+La ética profesional constituye uno de los pilares fundamentales de la abogacía, actuando siempre con honestidad, confidencialidad y transparencia.
+</p>
+
+</section>
+
+<section class="payment">
+
+<h2>Medios de Pago</h2>
+
+<div class="payment-grid">
+
+<div class="payment-box">
+<h3>Consulta Normal</h3>
+<p>Asesoramiento jurídico personalizado.</p>
+</div>
+
+<div class="payment-box">
+<h3>Consulta Virtual</h3>
+<p>Atención online desde cualquier lugar.</p>
+</div>
+
+<div class="payment-box">
+<h3>Consulta Urgente</h3>
+<p>Atención prioritaria para situaciones urgentes.</p>
+</div>
+
+</div>
+
+<div class="bank-box">
+
+<h3>Transferencia Bancaria</h3>
+
+<p><strong>CBU:</strong> 000000310003144986164</p>
+
+<br>
+
+<p>Una vez realizado el pago, enviar comprobante por WhatsApp para confirmar la consulta.</p>
+
+<br>
+
+<a href="https://wa.me/543704837999" target="_blank" class="submit-btn" style="text-decoration:none; display:inline-block;">
+Enviar comprobante
+</a>
+
+</div>
+
+<div class="info-box">
+<p>Las consultas jurídicas requieren reserva previa.</p>
+</div>
+
+</section>
+
+<section class="contact" id="consulta">
+
+<h2>Consulta rápida</h2>
+
+<form>
+
+<input type="text" placeholder="Nombre y apellido" required>
+
+<input type="tel" placeholder="Teléfono" required>
+
+<textarea placeholder="Escribí brevemente tu consulta"></textarea>
+
+<button type="submit" class="submit-btn">
+Reservar consulta
+</button>
+
+</form>
+
+<div class="info-box">
+
+<p><strong>Email:</strong> estudiojuridicofsaArg@gmail.com</p>
+
+<p><strong>Horario de atención:</strong> Lunes a viernes de 8:00 hs a 12:30 hs y de 18:00 hs a 20:00 hs.</p>
+
+<p><strong>Ciudad:</strong> Formosa, Argentina.</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Aquino María Abogada · Todos los derechos reservados.
+</footer>
+
+</div>
+
+<a class="floating-whatsapp" href="https://wa.me/543704837999" target="_blank">
+Hacé tu consulta ahora
+</a>
+
+</body>
+</html>
